@@ -4,3 +4,5 @@ Pillow
 scikit-learn
 scikit-fuzzy
 matplotlib
+torch
+pytest

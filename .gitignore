@@ -1,0 +1,4 @@
+Data_DRIVE/
+__pycache__/
+.pytest_cache/
+.venv/
